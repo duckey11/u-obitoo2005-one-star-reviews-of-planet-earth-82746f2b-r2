@@ -11,7 +11,7 @@ import sys
 
 REVIEW = (
     "One star. Planet Earth charged me 30 years of rent and the roof "
-    "still leaks every single April. Fix the weather or refund my deposit."
+    "still leaks every single April. Fix the roof or refund my deposit, plus interest."
 )
 
 
